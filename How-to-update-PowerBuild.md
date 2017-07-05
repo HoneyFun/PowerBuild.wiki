@@ -14,4 +14,4 @@ IF ON ANY MAC:
 4. Extract the .zip file.
 5. Where you just extracted the .zip file will be where PowerBuild is! Have fun!
 
-NOTE: POWERBUILD MAC IS STILL AT ALPHA 1.3.1. WILL BE CHANGES ASAP.
+NOTE: POWERBUILD MAC IS STILL AT ALPHA 1.3.1. WILL BE CHANGED ASAP.
